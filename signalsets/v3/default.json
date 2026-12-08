@@ -192,7 +192,7 @@
   ]},
 { "hdr": "784", "rax": "785", "fcm1": true, "dbg": true, "cmd": {"21": "54"}, "freq": 30,
   "signals": [
-    {"id": "ECLIPSE_ODO_784", "path": "Trips", "fmt": {"bix": 24, "len": 16, "max": 1677696, "mul": 128, "div": 5, "unit": "kilometers" }, "name": "Odometer"}
+    {"id": "ECLIPSE_ODO_784", "path": "Trips", "fmt": {"bix": 24, "len": 16, "max": 1677696, "mul": 128, "div": 5, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "796", "rax": "797", "fcm1": true, "dbg": true, "cmd": {"21": "20"}, "freq": 0.25,
   "signals": [
@@ -556,7 +556,7 @@
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "111F"}, "freq": 5,
   "signals": [
-    {"id": "ECLIPSE_CROSS_EOT", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "ECLIPSE_CROSS_EOT", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "1207"}, "freq": 1,
   "signals": [
